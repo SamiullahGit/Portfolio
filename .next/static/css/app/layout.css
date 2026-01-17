@@ -654,6 +654,9 @@ video {
   margin-left: auto;
   margin-right: auto;
 }
+.-mt-10 {
+  margin-top: -2.5rem;
+}
 .mb-0\.5 {
   margin-bottom: 0.125rem;
 }
@@ -1225,8 +1228,8 @@ video {
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
-.pb-20 {
-  padding-bottom: 5rem;
+.pb-10 {
+  padding-bottom: 2.5rem;
 }
 .pt-20 {
   padding-top: 5rem;
@@ -1569,6 +1572,10 @@ video {
 
 @media (min-width: 768px) {
 
+  .md\:-mt-20 {
+    margin-top: -5rem;
+  }
+
   .md\:flex {
     display: flex;
   }
@@ -1593,6 +1600,10 @@ video {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .md\:pt-40 {
+    padding-top: 10rem;
+  }
+
   .md\:text-3xl {
     font-size: 1.875rem;
     line-height: 2.25rem;
@@ -1613,6 +1624,10 @@ video {
 
   .lg\:col-span-2 {
     grid-column: span 2 / span 2;
+  }
+
+  .lg\:-mt-24 {
+    margin-top: -6rem;
   }
 
   .lg\:grid-cols-2 {

@@ -183,15 +183,21 @@ const Contact = () => {
 
             {/* Social Links */}
             <div className="mt-8 flex justify-center space-x-4">
-              {['GitHub', 'LinkedIn', 'Twitter'].map((platform) => (
+              {[
+                { name: 'GitHub', url: 'https://github.com/SamiullahGit' },
+                { name: 'LinkedIn', url: 'https://www.linkedin.com/in/sami-ullah-658365331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' },
+                { name: 'Twitter', url: '#' }
+              ].map((platform) => (
                 <motion.a
-                  key={platform}
+                  key={platform.name}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
-                  href="#"
+                  href={platform.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="px-6 py-2 rounded-full glass-effect hover:bg-white/10 transition-all"
                 >
-                  {platform}
+                  {platform.name}
                 </motion.a>
               ))}
             </div>
