@@ -5,7 +5,11 @@ import Navbar from '@/components/Navbar/Navbar'
 import AnimatedBackground from '@/components/UI/AnimatedBackground'
 import FloatingElements from '@/components/UI/FloatingElements'
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+})
 
 export const metadata: Metadata = {
   title: 'Sami Ullah | Portfolio',
@@ -19,7 +23,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} bg-black text-white overflow-x-hidden`}>
+      <body
+        className={`${inter.variable} bg-black text-white overflow-x-hidden font-sans`}
+      >
         <AnimatedBackground />
         <FloatingElements />
         <Navbar />
