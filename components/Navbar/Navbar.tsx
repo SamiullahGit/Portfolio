@@ -32,11 +32,11 @@ const Navbar = () => {
         <div className="container mx-auto px-6">
           <div className="flex items-center justify-between gap-4">
             {/* Logo */}
-            <a href="#home" className="flex items-center group shrink-0">
-              <div>
-                <span className="text-2xl md:text-3xl lg:text-4xl font-bold gradient-text">Port</span>
-                <span className="text-2xl md:text-3xl lg:text-4xl font-bold text-white">folio</span>
+            <a href="#home" className="flex items-center gap-3 group shrink-0">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                <span className="text-white font-bold text-xl">S</span>
               </div>
+              <span className="text-2xl md:text-3xl font-bold text-white">Sami Ullah</span>
             </a>
 
             {/* Desktop Navigation */}

@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Sparkles, Cpu } from 'lucide-react'
+import { ArrowRight, Cpu } from 'lucide-react'
 import Image from 'next/image'
 
 const Hero = () => {
@@ -21,20 +21,20 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <motion.div
-              initial={{ opacity: 0, scale: 0.5 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.2, type: 'spring' }}
-              className="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass-effect mb-8"
-            >
-              <Sparkles className="w-4 h-4 text-yellow-400" />
-              <span className="text-sm">Innovative Developer</span>
-            </motion.div>
-
-            <h1 className="text-5xl md:text-7xl font-bold mb-6">
+            <h1 className="text-5xl md:text-7xl font-bold mb-4">
               <span className="block">Hi, I'm</span>
               <span className="gradient-text">Sami Ullah</span>
             </h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.6 }}
+              className="text-lg md:text-xl font-semibold text-gray-400 tracking-wide mb-6"
+            >
+              Computer Science Student At{' '}
+              <span className="text-white font-bold">NUST</span>
+            </motion.p>
 
             <p className="text-xl text-gray-300 mb-8 max-w-2xl">
               I build intelligent solutions that bridge the gap between 
